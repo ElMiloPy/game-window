@@ -1,5 +1,24 @@
 #pragma once
 
+#ifdef _WIN32
+// Windows headers define these as VK_* macros.
+#undef LEFT
+#undef RIGHT
+#undef UP
+#undef DOWN
+#undef HOME
+#undef END
+#undef INSERT
+#undef DELETE
+#undef TAB
+#undef ENTER
+#undef ESCAPE
+#undef SPACE
+#undef PAUSE
+#undef BACK
+#undef UNKNOWN
+#endif
+
 enum class KeyCode {
     UNKNOWN = 0,
     BACK = 4,
